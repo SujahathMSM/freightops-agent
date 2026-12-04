@@ -1,0 +1,15 @@
+NORTHWIND OCEAN LINE A/S
+RECHNUNG / INVOICE  Nr. NWO-26-40558
+Datum / Date: 10.11.2026
+Empfänger / Bill to: Flexport International B.V.
+Container-Nr.: NWOU 273352-5
+
+Pos | Leistung / Service | Betrag EUR
+1 | Seefracht / Sea freight | 2.625,00
+2 | Treibstoffzuschlag / Fuel surcharge | 416,00
+3 | Terminalgebühr Abgangshafen / THC origin | 251,00
+4 | Terminalgebühr Zielhafen / THC destination | 173,00
+5 | Dokumentationsgebühr / Documentation | 87,00
+6 | ISPS-Zuschlag / ISPS | 18,00
+
+Gesamtbetrag / Total: EUR 3.570,00

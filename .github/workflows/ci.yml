@@ -1,0 +1,27 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      # Unit tests + workflow tests (Temporal time-skipping test server is downloaded automatically)
+      - run: npm test
+      # The dataset is generated deterministically; fail if someone edits it by hand or forgets to commit it
+      - run: npm run eval:generate && git diff --exit-code evals/dataset
+      # Deterministic checks must catch every planted problem with zero false alarms
+      - run: npm run eval:rules
+      - name: Eval summary
+        if: always()
+        run: cat evals/results/rules.md >> "$GITHUB_STEP_SUMMARY"

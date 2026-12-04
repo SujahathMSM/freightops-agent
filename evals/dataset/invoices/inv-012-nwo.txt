@@ -1,0 +1,15 @@
+NORTHWIND OCEAN LINE A/S
+RECHNUNG / INVOICE  Nr. NWO-26-69352
+Datum / Date: 13.11.2026
+Empfänger / Bill to: Flexport International B.V.
+Container-Nr.: NWOU 297109-8
+
+Pos | Leistung / Service | Betrag EUR
+1 | Grundfracht / Base freight | 2.337,00
+2 | Treibstoffzuschlag / Fuel surcharge | 459,00
+3 | Terminalgebühr Abgangshafen / THC origin | 154,00
+4 | Terminalgebühr Zielhafen / THC destination | 309,00
+5 | B/L-Gebühr / B/L fee | 70,00
+6 | ISPS-Zuschlag / ISPS | 24,00
+
+Gesamtbetrag / Total: EUR 3.353,00

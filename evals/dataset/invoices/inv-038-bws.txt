@@ -1,0 +1,16 @@
+Bluewater Shipping Ltd. | Tax invoice
+Ref: BWS-26-89131    Date: 13 Nov 2026
+Customer: Flexport International B.V.
+Equipment: BWSU2654331 (40HC)
+
+Charges
+ 1. Ocean freight - FCL ..................... $2,314.00
+ 2. Bunker surcharge ........................ $249.00
+ 3. Terminal handling, Shanghai (origin) .... $174.00
+ 4. Terminal handling at destination ........ $204.00
+ 5. Bill of lading fee ...................... $48.00
+ 6. Security surcharge (ISPS) ............... $21.00
+ 7. Container cleaning fee .................. $124.33
+
+Amount payable: $3,134.33
+Please quote our reference with your payment.

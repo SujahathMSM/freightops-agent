@@ -1,0 +1,22 @@
+KESTREL CONTAINER LINE
+Freight Invoice
+
+Invoice No:   KCL-26-57637
+Invoice Date: 2026-11-12
+Bill To:      Flexport International B.V., Amsterdam
+Container:    KCLU 257514-8
+Vessel/Voy:   KESTREL DAWN / 043E
+Currency:     USD
+
+Description                               Amount
+------------------------------------------------
+Basic Ocean Freight                     1,841.00
+Bunker Adjustment Factor                  400.00
+THC - Port of Loading                     165.00
+Destination Terminal Handling             206.00
+B/L Fee                                    78.00
+Port Security Fee                          23.00
+------------------------------------------------
+TOTAL DUE                           USD 2,663.00
+
+Payment terms: 30 days net.

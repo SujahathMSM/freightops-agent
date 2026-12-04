@@ -1,0 +1,15 @@
+Bluewater Shipping Ltd. | Tax invoice
+Ref: BWS-26-43607    Date: 15 Nov 2026
+Customer: Flexport International B.V.
+Equipment: BWSU3129472 (40HC)
+
+Charges
+ 1. Ocean freight - FCL ..................... $2,210.00
+ 2. Fuel surcharge (BAF) .................... $467.00
+ 3. Terminal handling, Shanghai (origin) .... $223.00
+ 4. Destination THC Rotterdam ............... $309.00
+ 5. Docs fee ................................ $85.00
+ 6. Security surcharge (ISPS) ............... $18.00
+
+Amount payable: $3,312.00
+Please quote our reference with your payment.

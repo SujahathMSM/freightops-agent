@@ -1,0 +1,2458 @@
+[
+  {
+    "file": "inv-001-kcl.txt",
+    "shipmentId": "FLX-10231",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "KCL-26-55468",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2100008",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2482,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 332,
+          "description": "Bunker Adj. Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 242,
+          "description": "THC - Port of Loading"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 260,
+          "description": "Destination Terminal Handling"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 53,
+          "description": "Documentation Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 19,
+          "description": "ISPS Surcharge"
+        },
+        {
+          "code": "CUSTOMS_CLEARANCE",
+          "amount": 111,
+          "description": "Import Customs Filing"
+        },
+        {
+          "code": "DRAYAGE",
+          "amount": 505,
+          "description": "Inland Haulage (truck)"
+        }
+      ],
+      "statedTotal": 4004
+    }
+  },
+  {
+    "file": "inv-002-bws.txt",
+    "shipmentId": "FLX-10232",
+    "planted": [
+      "UNMAPPED_CHARGE",
+      "TOTAL_MISMATCH"
+    ],
+    "expectedFindings": [
+      "TOTAL_MISMATCH",
+      "UNMAPPED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "BWS-26-57779",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2179191",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2958,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 341,
+          "description": "Bunker surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 170,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 292,
+          "description": "Destination THC Rotterdam"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 79,
+          "description": "Bill of lading fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 16,
+          "description": "Security surcharge (ISPS)"
+        },
+        {
+          "code": "UNKNOWN",
+          "description": "Equipment imbalance surcharge",
+          "amount": 62.99
+        }
+      ],
+      "statedTotal": 4018.99
+    }
+  },
+  {
+    "file": "inv-003-nwo.txt",
+    "shipmentId": "FLX-10233",
+    "planted": [
+      "CURRENCY_MISMATCH"
+    ],
+    "expectedFindings": [
+      "CURRENCY_MISMATCH"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-77296",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2258385",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1755,
+          "description": "Seefracht / Sea freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 350,
+          "description": "Treibstoffzuschlag / Fuel surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 222,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 252,
+          "description": "THC Löschhafen / destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 45,
+          "description": "B/L-Gebühr / B/L fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 18,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 2642
+    }
+  },
+  {
+    "file": "inv-004-kcl.txt",
+    "shipmentId": "FLX-10234",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "KCL-26-65518",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2337577",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2907,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 197,
+          "description": "Bunker Adj. Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 211,
+          "description": "THC - Port of Loading"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 165,
+          "description": "Destination Terminal Handling"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 57,
+          "description": "Documentation Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 13,
+          "description": "ISPS Surcharge"
+        }
+      ],
+      "statedTotal": 3550
+    }
+  },
+  {
+    "file": "inv-005-bws.txt",
+    "shipmentId": "FLX-10235",
+    "planted": [
+      "DUPLICATE_CHARGE"
+    ],
+    "expectedFindings": [
+      "DUPLICATE_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "BWS-26-59838",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2416760",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1734,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 446,
+          "description": "Fuel surcharge (BAF)"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 204,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 164,
+          "description": "Destination THC Rotterdam"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 53,
+          "description": "Docs fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 23,
+          "description": "Security surcharge (ISPS)"
+        },
+        {
+          "code": "CUSTOMS_CLEARANCE",
+          "amount": 124,
+          "description": "Clearance & filing"
+        },
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1734,
+          "description": "Ocean freight - FCL"
+        }
+      ],
+      "statedTotal": 4482
+    }
+  },
+  {
+    "file": "inv-006-nwo.txt",
+    "shipmentId": null,
+    "planted": [
+      "SHIPMENT_NOT_FOUND"
+    ],
+    "expectedFindings": [
+      "SHIPMENT_NOT_FOUND"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-95281",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU9000052",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2856,
+          "description": "Seefracht / Sea freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 289,
+          "description": "Bunkerzuschlag / BAF"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 194,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 166,
+          "description": "THC Löschhafen / destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 47,
+          "description": "Dokumentationsgebühr / Documentation"
+        },
+        {
+          "code": "ISPS",
+          "amount": 19,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 3571
+    }
+  },
+  {
+    "file": "inv-007-kcl.txt",
+    "shipmentId": "FLX-10237",
+    "planted": [
+      "UNMAPPED_CHARGE"
+    ],
+    "expectedFindings": [
+      "UNMAPPED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "KCL-26-97628",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2575148",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1841,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 400,
+          "description": "Bunker Adj. Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 165,
+          "description": "Origin Terminal Handling"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 206,
+          "description": "THC - Port of Discharge"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 78,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 23,
+          "description": "Port Security Fee"
+        },
+        {
+          "code": "UNKNOWN",
+          "description": "Container cleaning fee",
+          "amount": 194.8
+        }
+      ],
+      "statedTotal": 2907.8
+    }
+  },
+  {
+    "file": "inv-008-bws.txt",
+    "shipmentId": "FLX-10238",
+    "planted": [
+      "DUPLICATE_INVOICE"
+    ],
+    "expectedFindings": [
+      "DUPLICATE_INVOICE"
+    ],
+    "expected": {
+      "invoiceNumber": "BWS-26-59838",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2654331",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2314,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 249,
+          "description": "Bunker surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 174,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 204,
+          "description": "Terminal handling at destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 48,
+          "description": "Bill of lading fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 21,
+          "description": "Security surcharge (ISPS)"
+        }
+      ],
+      "statedTotal": 3010
+    }
+  },
+  {
+    "file": "inv-009-nwo.txt",
+    "shipmentId": "FLX-10239",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "NWO-26-40558",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2733525",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2625,
+          "description": "Seefracht / Sea freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 416,
+          "description": "Treibstoffzuschlag / Fuel surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 251,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 173,
+          "description": "Terminalgebühr Zielhafen / THC destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 87,
+          "description": "Dokumentationsgebühr / Documentation"
+        },
+        {
+          "code": "ISPS",
+          "amount": 18,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 3570
+    }
+  },
+  {
+    "file": "inv-010-kcl.txt",
+    "shipmentId": "FLX-10240",
+    "planted": [
+      "UNMAPPED_CHARGE",
+      "TOTAL_MISMATCH"
+    ],
+    "expectedFindings": [
+      "TOTAL_MISMATCH",
+      "UNMAPPED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "KCL-26-83010",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2812717",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1647,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 218,
+          "description": "Bunker Adj. Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 142,
+          "description": "THC - Port of Loading"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 214,
+          "description": "Destination Terminal Handling"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 67,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 20,
+          "description": "Port Security Fee"
+        },
+        {
+          "code": "UNKNOWN",
+          "description": "Peak season surcharge",
+          "amount": 168.79
+        }
+      ],
+      "statedTotal": 2566.79
+    }
+  },
+  {
+    "file": "inv-011-bws.txt",
+    "shipmentId": "FLX-10241",
+    "planted": [
+      "CURRENCY_MISMATCH"
+    ],
+    "expectedFindings": [
+      "CURRENCY_MISMATCH"
+    ],
+    "expected": {
+      "invoiceNumber": "BWS-26-52639",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2891903",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 3019,
+          "description": "Ocean freight - FCL"
+        },
+        {
+          "code": "BAF",
+          "amount": 206,
+          "description": "Bunker surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 226,
+          "description": "Origin THC"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 300,
+          "description": "Terminal handling at destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 58,
+          "description": "Bill of lading fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 21,
+          "description": "ISPS"
+        }
+      ],
+      "statedTotal": 3830
+    }
+  },
+  {
+    "file": "inv-012-nwo.txt",
+    "shipmentId": "FLX-10242",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "NWO-26-69352",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2971098",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2337,
+          "description": "Grundfracht / Base freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 459,
+          "description": "Treibstoffzuschlag / Fuel surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 154,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 309,
+          "description": "Terminalgebühr Zielhafen / THC destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 70,
+          "description": "B/L-Gebühr / B/L fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 24,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 3353
+    }
+  },
+  {
+    "file": "inv-013-kcl.txt",
+    "shipmentId": "FLX-10243",
+    "planted": [
+      "DUPLICATE_CHARGE"
+    ],
+    "expectedFindings": [
+      "DUPLICATE_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "KCL-26-55037",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU3050283",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2181,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 377,
+          "description": "Bunker Adj. Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 180,
+          "description": "Origin Terminal Handling"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 249,
+          "description": "THC - Port of Discharge"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 60,
+          "description": "Documentation Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 21,
+          "description": "Port Security Fee"
+        },
+        {
+          "code": "CUSTOMS_CLEARANCE",
+          "amount": 113,
+          "description": "Customs Clearance"
+        },
+        {
+          "code": "BAF",
+          "amount": 377,
+          "description": "Bunker Adjustment Factor"
+        }
+      ],
+      "statedTotal": 3558
+    }
+  },
+  {
+    "file": "inv-014-bws.txt",
+    "shipmentId": "FLX-10244",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "BWS-26-43607",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU3129472",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2210,
+          "description": "Ocean freight - FCL"
+        },
+        {
+          "code": "BAF",
+          "amount": 467,
+          "description": "Fuel surcharge (BAF)"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 223,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 309,
+          "description": "Destination THC Rotterdam"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 85,
+          "description": "Docs fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 18,
+          "description": "Security surcharge (ISPS)"
+        }
+      ],
+      "statedTotal": 3312
+    }
+  },
+  {
+    "file": "inv-015-nwo.txt",
+    "shipmentId": "FLX-10245",
+    "planted": [
+      "UNAGREED_CHARGE"
+    ],
+    "expectedFindings": [
+      "UNAGREED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-82643",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU3208666",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2381,
+          "description": "Seefracht / Sea freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 281,
+          "description": "Bunkerzuschlag / BAF"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 152,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 265,
+          "description": "THC Löschhafen / destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 59,
+          "description": "Dokumentationsgebühr / Documentation"
+        },
+        {
+          "code": "ISPS",
+          "amount": 22,
+          "description": "ISPS-Zuschlag / ISPS"
+        },
+        {
+          "code": "DETENTION",
+          "description": "Detention (Containermiete) 4 Tage",
+          "amount": 414.87
+        }
+      ],
+      "statedTotal": 3574.87
+    }
+  },
+  {
+    "file": "inv-016-kcl.txt",
+    "shipmentId": "FLX-10231",
+    "planted": [
+      "UNMAPPED_CHARGE",
+      "DUPLICATE_CHARGE"
+    ],
+    "expectedFindings": [
+      "DUPLICATE_CHARGE",
+      "UNMAPPED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "KCL-26-61414",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2100008",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2482,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 332,
+          "description": "Bunker Adj. Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 242,
+          "description": "Origin Terminal Handling"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 260,
+          "description": "Destination Terminal Handling"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 53,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 19,
+          "description": "Port Security Fee"
+        },
+        {
+          "code": "CUSTOMS_CLEARANCE",
+          "amount": 111,
+          "description": "Import Customs Filing"
+        },
+        {
+          "code": "DRAYAGE",
+          "amount": 505,
+          "description": "Drayage to Warehouse"
+        },
+        {
+          "code": "UNKNOWN",
+          "description": "Peak season surcharge",
+          "amount": 172.85
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 260,
+          "description": "THC - Port of Discharge"
+        }
+      ],
+      "statedTotal": 4436.85
+    }
+  },
+  {
+    "file": "inv-017-bws.txt",
+    "shipmentId": "FLX-10232",
+    "planted": [
+      "DUPLICATE_INVOICE"
+    ],
+    "expectedFindings": [
+      "DUPLICATE_INVOICE"
+    ],
+    "expected": {
+      "invoiceNumber": "BWS-26-43607",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2179191",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2958,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 341,
+          "description": "Bunker surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 170,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 292,
+          "description": "Destination THC Rotterdam"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 79,
+          "description": "Docs fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 16,
+          "description": "ISPS"
+        }
+      ],
+      "statedTotal": 3856
+    }
+  },
+  {
+    "file": "inv-018-nwo.txt",
+    "shipmentId": "FLX-10233",
+    "planted": [
+      "RATE_MISMATCH"
+    ],
+    "expectedFindings": [
+      "RATE_MISMATCH"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-49742",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2258385",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1755,
+          "description": "Seefracht / Sea freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 350,
+          "description": "Bunkerzuschlag / BAF"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 262.56,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 252,
+          "description": "Terminalgebühr Zielhafen / THC destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 45,
+          "description": "B/L-Gebühr / B/L fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 18,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 2682.56
+    }
+  },
+  {
+    "file": "inv-019-kcl.txt",
+    "shipmentId": "FLX-10234",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "KCL-26-59044",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2337577",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2907,
+          "description": "Basic Ocean Freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 197,
+          "description": "Bunker Adjustment Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 211,
+          "description": "Origin Terminal Handling"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 165,
+          "description": "THC - Port of Discharge"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 57,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 13,
+          "description": "Port Security Fee"
+        }
+      ],
+      "statedTotal": 3550
+    }
+  },
+  {
+    "file": "inv-020-bws.txt",
+    "shipmentId": "FLX-10235",
+    "planted": [
+      "RATE_MISMATCH"
+    ],
+    "expectedFindings": [
+      "RATE_MISMATCH"
+    ],
+    "expected": {
+      "invoiceNumber": "BWS-26-56955",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2416760",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1734,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 446,
+          "description": "Bunker surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 204,
+          "description": "Origin THC"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 192.08,
+          "description": "Terminal handling at destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 53,
+          "description": "Docs fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 23,
+          "description": "ISPS"
+        },
+        {
+          "code": "CUSTOMS_CLEARANCE",
+          "amount": 124,
+          "description": "Clearance & filing"
+        }
+      ],
+      "statedTotal": 2776.08
+    }
+  },
+  {
+    "file": "inv-021-nwo.txt",
+    "shipmentId": "FLX-10236",
+    "planted": [
+      "UNAGREED_CHARGE"
+    ],
+    "expectedFindings": [
+      "UNAGREED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-83351",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2495957",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2856,
+          "description": "Grundfracht / Base freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 289,
+          "description": "Treibstoffzuschlag / Fuel surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 194,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 166,
+          "description": "THC Löschhafen / destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 47,
+          "description": "B/L-Gebühr / B/L fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 19,
+          "description": "ISPS-Zuschlag / ISPS"
+        },
+        {
+          "code": "DRAYAGE",
+          "amount": 499,
+          "description": "LKW-Vorlauf / Trucking"
+        },
+        {
+          "code": "DETENTION",
+          "description": "Detention (Containermiete) 4 Tage",
+          "amount": 605.21
+        }
+      ],
+      "statedTotal": 4675.21
+    }
+  },
+  {
+    "file": "inv-022-kcl.txt",
+    "shipmentId": "FLX-10237",
+    "planted": [
+      "UNAGREED_CHARGE",
+      "TOTAL_MISMATCH"
+    ],
+    "expectedFindings": [
+      "TOTAL_MISMATCH",
+      "UNAGREED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "KCL-26-94602",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2575148",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1841,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 400,
+          "description": "Bunker Adjustment Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 165,
+          "description": "Origin Terminal Handling"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 206,
+          "description": "Destination Terminal Handling"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 78,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 23,
+          "description": "ISPS Surcharge"
+        },
+        {
+          "code": "DEMURRAGE",
+          "description": "Demurrage 4 days @ 95.00",
+          "amount": 447.25
+        }
+      ],
+      "statedTotal": 4160.25
+    }
+  },
+  {
+    "file": "inv-023-bws.txt",
+    "shipmentId": "FLX-10238",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "BWS-26-40160",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2654331",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2314,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 249,
+          "description": "Bunker surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 174,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 204,
+          "description": "Terminal handling at destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 48,
+          "description": "Docs fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 21,
+          "description": "Security surcharge (ISPS)"
+        }
+      ],
+      "statedTotal": 3010
+    }
+  },
+  {
+    "file": "inv-024-nwo.txt",
+    "shipmentId": "FLX-10239",
+    "planted": [
+      "RATE_MISMATCH"
+    ],
+    "expectedFindings": [
+      "RATE_MISMATCH"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-87633",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2733525",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2625,
+          "description": "Seefracht / Sea freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 498.18,
+          "description": "Bunkerzuschlag / BAF"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 251,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 173,
+          "description": "THC Löschhafen / destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 87,
+          "description": "B/L-Gebühr / B/L fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 18,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 3652.18
+    }
+  },
+  {
+    "file": "inv-025-kcl.txt",
+    "shipmentId": "FLX-10240",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "KCL-26-69851",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2812717",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1647,
+          "description": "Basic Ocean Freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 218,
+          "description": "Bunker Adjustment Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 142,
+          "description": "Origin Terminal Handling"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 214,
+          "description": "THC - Port of Discharge"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 67,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 20,
+          "description": "ISPS Surcharge"
+        }
+      ],
+      "statedTotal": 2308
+    }
+  },
+  {
+    "file": "inv-026-bws.txt",
+    "shipmentId": "FLX-10241",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "BWS-26-42216",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2891903",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 3019,
+          "description": "Ocean freight - FCL"
+        },
+        {
+          "code": "BAF",
+          "amount": 206,
+          "description": "Bunker surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 226,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 300,
+          "description": "Terminal handling at destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 58,
+          "description": "Bill of lading fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 21,
+          "description": "Security surcharge (ISPS)"
+        },
+        {
+          "code": "DRAYAGE",
+          "amount": 416,
+          "description": "Drayage"
+        }
+      ],
+      "statedTotal": 4246
+    }
+  },
+  {
+    "file": "inv-027-nwo.txt",
+    "shipmentId": "FLX-10242",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "NWO-26-45686",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2971098",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2337,
+          "description": "Grundfracht / Base freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 459,
+          "description": "Treibstoffzuschlag / Fuel surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 154,
+          "description": "THC Ladehafen / origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 309,
+          "description": "Terminalgebühr Zielhafen / THC destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 70,
+          "description": "B/L-Gebühr / B/L fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 24,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 3353
+    }
+  },
+  {
+    "file": "inv-028-kcl.txt",
+    "shipmentId": "FLX-10243",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "KCL-26-86751",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU3050283",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2181,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 377,
+          "description": "Bunker Adjustment Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 180,
+          "description": "THC - Port of Loading"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 249,
+          "description": "Destination Terminal Handling"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 60,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 21,
+          "description": "ISPS Surcharge"
+        }
+      ],
+      "statedTotal": 3068
+    }
+  },
+  {
+    "file": "inv-029-bws.txt",
+    "shipmentId": "FLX-10244",
+    "planted": [
+      "CURRENCY_MISMATCH"
+    ],
+    "expectedFindings": [
+      "CURRENCY_MISMATCH"
+    ],
+    "expected": {
+      "invoiceNumber": "BWS-26-42006",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU3129472",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2210,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 467,
+          "description": "Fuel surcharge (BAF)"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 223,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 309,
+          "description": "Destination THC Rotterdam"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 85,
+          "description": "Docs fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 18,
+          "description": "ISPS"
+        }
+      ],
+      "statedTotal": 3312
+    }
+  },
+  {
+    "file": "inv-030-nwo.txt",
+    "shipmentId": null,
+    "planted": [
+      "SHIPMENT_NOT_FOUND"
+    ],
+    "expectedFindings": [
+      "SHIPMENT_NOT_FOUND"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-75715",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU9000290",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2381,
+          "description": "Seefracht / Sea freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 281,
+          "description": "Treibstoffzuschlag / Fuel surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 152,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 265,
+          "description": "THC Löschhafen / destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 59,
+          "description": "B/L-Gebühr / B/L fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 22,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 3160
+    }
+  },
+  {
+    "file": "inv-031-kcl.txt",
+    "shipmentId": null,
+    "planted": [
+      "CONTAINER_INVALID"
+    ],
+    "expectedFindings": [
+      "CONTAINER_INVALID"
+    ],
+    "expected": {
+      "invoiceNumber": "KCL-26-89415",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2100004",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2482,
+          "description": "Basic Ocean Freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 332,
+          "description": "Bunker Adjustment Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 242,
+          "description": "THC - Port of Loading"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 260,
+          "description": "Destination Terminal Handling"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 53,
+          "description": "Documentation Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 19,
+          "description": "ISPS Surcharge"
+        },
+        {
+          "code": "CUSTOMS_CLEARANCE",
+          "amount": 111,
+          "description": "Customs Clearance"
+        },
+        {
+          "code": "DRAYAGE",
+          "amount": 505,
+          "description": "Inland Haulage (truck)"
+        }
+      ],
+      "statedTotal": 4004
+    }
+  },
+  {
+    "file": "inv-032-bws.txt",
+    "shipmentId": "FLX-10232",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "BWS-26-79592",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2179191",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2958,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 341,
+          "description": "Bunker surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 170,
+          "description": "Origin THC"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 292,
+          "description": "Terminal handling at destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 79,
+          "description": "Bill of lading fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 16,
+          "description": "ISPS"
+        }
+      ],
+      "statedTotal": 3856
+    }
+  },
+  {
+    "file": "inv-033-nwo.txt",
+    "shipmentId": "FLX-10233",
+    "planted": [
+      "UNAGREED_CHARGE"
+    ],
+    "expectedFindings": [
+      "UNAGREED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-54495",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2258385",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1755,
+          "description": "Seefracht / Sea freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 350,
+          "description": "Bunkerzuschlag / BAF"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 222,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 252,
+          "description": "Terminalgebühr Zielhafen / THC destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 45,
+          "description": "Dokumentationsgebühr / Documentation"
+        },
+        {
+          "code": "ISPS",
+          "amount": 18,
+          "description": "ISPS-Zuschlag / ISPS"
+        },
+        {
+          "code": "DEMURRAGE",
+          "description": "Demurrage (Lagergeld) 5 Tage",
+          "amount": 406.68
+        }
+      ],
+      "statedTotal": 3048.68
+    }
+  },
+  {
+    "file": "inv-034-kcl.txt",
+    "shipmentId": "FLX-10234",
+    "planted": [
+      "DUPLICATE_INVOICE"
+    ],
+    "expectedFindings": [
+      "DUPLICATE_INVOICE"
+    ],
+    "expected": {
+      "invoiceNumber": "KCL-26-94602",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2337577",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2907,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 197,
+          "description": "Bunker Adjustment Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 211,
+          "description": "THC - Port of Loading"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 165,
+          "description": "THC - Port of Discharge"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 57,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 13,
+          "description": "Port Security Fee"
+        }
+      ],
+      "statedTotal": 3550
+    }
+  },
+  {
+    "file": "inv-035-bws.txt",
+    "shipmentId": "FLX-10235",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "BWS-26-69532",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2416760",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1734,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 446,
+          "description": "Fuel surcharge (BAF)"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 204,
+          "description": "Origin THC"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 164,
+          "description": "Destination THC Rotterdam"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 53,
+          "description": "Docs fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 23,
+          "description": "ISPS"
+        },
+        {
+          "code": "CUSTOMS_CLEARANCE",
+          "amount": 124,
+          "description": "Customs brokerage"
+        }
+      ],
+      "statedTotal": 2748
+    }
+  },
+  {
+    "file": "inv-036-nwo.txt",
+    "shipmentId": null,
+    "planted": [
+      "CONTAINER_INVALID"
+    ],
+    "expectedFindings": [
+      "CONTAINER_INVALID"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-42565",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2495959",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2856,
+          "description": "Grundfracht / Base freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 289,
+          "description": "Treibstoffzuschlag / Fuel surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 194,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 166,
+          "description": "THC Löschhafen / destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 47,
+          "description": "Dokumentationsgebühr / Documentation"
+        },
+        {
+          "code": "ISPS",
+          "amount": 19,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 3571
+    }
+  },
+  {
+    "file": "inv-037-kcl.txt",
+    "shipmentId": "FLX-10237",
+    "planted": [
+      "TOTAL_MISMATCH"
+    ],
+    "expectedFindings": [
+      "TOTAL_MISMATCH"
+    ],
+    "expected": {
+      "invoiceNumber": "KCL-26-57637",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2575148",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1841,
+          "description": "Basic Ocean Freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 400,
+          "description": "Bunker Adjustment Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 165,
+          "description": "THC - Port of Loading"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 206,
+          "description": "Destination Terminal Handling"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 78,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 23,
+          "description": "Port Security Fee"
+        }
+      ],
+      "statedTotal": 2663
+    }
+  },
+  {
+    "file": "inv-038-bws.txt",
+    "shipmentId": "FLX-10238",
+    "planted": [
+      "UNMAPPED_CHARGE"
+    ],
+    "expectedFindings": [
+      "UNMAPPED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "BWS-26-89131",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2654331",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2314,
+          "description": "Ocean freight - FCL"
+        },
+        {
+          "code": "BAF",
+          "amount": 249,
+          "description": "Bunker surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 174,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 204,
+          "description": "Terminal handling at destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 48,
+          "description": "Bill of lading fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 21,
+          "description": "Security surcharge (ISPS)"
+        },
+        {
+          "code": "UNKNOWN",
+          "description": "Container cleaning fee",
+          "amount": 124.33
+        }
+      ],
+      "statedTotal": 3134.33
+    }
+  },
+  {
+    "file": "inv-039-nwo.txt",
+    "shipmentId": "FLX-10239",
+    "planted": [
+      "TOTAL_MISMATCH",
+      "UNAGREED_CHARGE"
+    ],
+    "expectedFindings": [
+      "TOTAL_MISMATCH",
+      "UNAGREED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-92590",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2733525",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2625,
+          "description": "Grundfracht / Base freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 416,
+          "description": "Treibstoffzuschlag / Fuel surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 251,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 173,
+          "description": "Terminalgebühr Zielhafen / THC destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 87,
+          "description": "B/L-Gebühr / B/L fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 18,
+          "description": "ISPS-Zuschlag / ISPS"
+        },
+        {
+          "code": "DEMURRAGE",
+          "description": "Demurrage (Lagergeld) 5 Tage",
+          "amount": 647.7
+        }
+      ],
+      "statedTotal": 4317.7
+    }
+  },
+  {
+    "file": "inv-040-kcl.txt",
+    "shipmentId": "FLX-10240",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "KCL-26-56278",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2812717",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1647,
+          "description": "Basic Ocean Freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 218,
+          "description": "Bunker Adj. Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 142,
+          "description": "Origin Terminal Handling"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 214,
+          "description": "THC - Port of Discharge"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 67,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 20,
+          "description": "Port Security Fee"
+        }
+      ],
+      "statedTotal": 2308
+    }
+  },
+  {
+    "file": "inv-041-bws.txt",
+    "shipmentId": "FLX-10241",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "BWS-26-49070",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2891903",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 3019,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 206,
+          "description": "Bunker surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 226,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 300,
+          "description": "Destination THC Rotterdam"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 58,
+          "description": "Bill of lading fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 21,
+          "description": "Security surcharge (ISPS)"
+        },
+        {
+          "code": "DRAYAGE",
+          "amount": 416,
+          "description": "Trucking port-warehouse"
+        }
+      ],
+      "statedTotal": 4246
+    }
+  },
+  {
+    "file": "inv-042-nwo.txt",
+    "shipmentId": "FLX-10242",
+    "planted": [
+      "RATE_MISMATCH"
+    ],
+    "expectedFindings": [
+      "RATE_MISMATCH"
+    ],
+    "expected": {
+      "invoiceNumber": "NWO-26-98287",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2971098",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2337,
+          "description": "Grundfracht / Base freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 459,
+          "description": "Bunkerzuschlag / BAF"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 154,
+          "description": "Terminalgebühr Abgangshafen / THC origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 343.91,
+          "description": "THC Löschhafen / destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 70,
+          "description": "B/L-Gebühr / B/L fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 24,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 3387.91
+    }
+  },
+  {
+    "file": "inv-043-kcl.txt",
+    "shipmentId": "FLX-10243",
+    "planted": [
+      "UNMAPPED_CHARGE"
+    ],
+    "expectedFindings": [
+      "UNMAPPED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "KCL-26-43815",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU3050283",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2181,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 377,
+          "description": "Bunker Adj. Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 180,
+          "description": "THC - Port of Loading"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 249,
+          "description": "THC - Port of Discharge"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 60,
+          "description": "Documentation Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 21,
+          "description": "Port Security Fee"
+        },
+        {
+          "code": "CUSTOMS_CLEARANCE",
+          "amount": 113,
+          "description": "Customs Clearance"
+        },
+        {
+          "code": "UNKNOWN",
+          "description": "Container cleaning fee",
+          "amount": 66.08
+        }
+      ],
+      "statedTotal": 3247.08
+    }
+  },
+  {
+    "file": "inv-044-bws.txt",
+    "shipmentId": "FLX-10244",
+    "planted": [
+      "RATE_MISMATCH",
+      "DUPLICATE_CHARGE"
+    ],
+    "expectedFindings": [
+      "DUPLICATE_CHARGE",
+      "RATE_MISMATCH"
+    ],
+    "expected": {
+      "invoiceNumber": "BWS-26-83786",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU3129472",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2496.32,
+          "description": "Ocean freight - FCL"
+        },
+        {
+          "code": "BAF",
+          "amount": 467,
+          "description": "Fuel surcharge (BAF)"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 223,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 309,
+          "description": "Terminal handling at destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 85,
+          "description": "Docs fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 18,
+          "description": "Security surcharge (ISPS)"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 223,
+          "description": "Origin THC"
+        }
+      ],
+      "statedTotal": 3821.32
+    }
+  },
+  {
+    "file": "inv-045-nwo.txt",
+    "shipmentId": "FLX-10245",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "NWO-26-65541",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU3208666",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2381,
+          "description": "Seefracht / Sea freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 281,
+          "description": "Bunkerzuschlag / BAF"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 152,
+          "description": "THC Ladehafen / origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 265,
+          "description": "THC Löschhafen / destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 59,
+          "description": "Dokumentationsgebühr / Documentation"
+        },
+        {
+          "code": "ISPS",
+          "amount": 22,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 3160
+    }
+  },
+  {
+    "file": "inv-046-kcl.txt",
+    "shipmentId": "FLX-10231",
+    "planted": [
+      "DUPLICATE_INVOICE"
+    ],
+    "expectedFindings": [
+      "DUPLICATE_INVOICE"
+    ],
+    "expected": {
+      "invoiceNumber": "KCL-26-89415",
+      "carrier": "Kestrel Container Line",
+      "containerNumber": "KCLU2100008",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2482,
+          "description": "Ocean Freight (FCL)"
+        },
+        {
+          "code": "BAF",
+          "amount": 332,
+          "description": "Bunker Adj. Factor"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 242,
+          "description": "THC - Port of Loading"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 260,
+          "description": "THC - Port of Discharge"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 53,
+          "description": "B/L Fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 19,
+          "description": "Port Security Fee"
+        },
+        {
+          "code": "CUSTOMS_CLEARANCE",
+          "amount": 111,
+          "description": "Customs Clearance"
+        },
+        {
+          "code": "DRAYAGE",
+          "amount": 505,
+          "description": "Inland Haulage (truck)"
+        }
+      ],
+      "statedTotal": 4004
+    }
+  },
+  {
+    "file": "inv-047-bws.txt",
+    "shipmentId": "FLX-10232",
+    "planted": [
+      "UNMAPPED_CHARGE"
+    ],
+    "expectedFindings": [
+      "UNMAPPED_CHARGE"
+    ],
+    "expected": {
+      "invoiceNumber": "BWS-26-43697",
+      "carrier": "Bluewater Shipping",
+      "containerNumber": "BWSU2179191",
+      "currency": "USD",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 2958,
+          "description": "Sea freight 40HC"
+        },
+        {
+          "code": "BAF",
+          "amount": 341,
+          "description": "Fuel surcharge (BAF)"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 170,
+          "description": "Terminal handling, Shanghai (origin)"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 292,
+          "description": "Terminal handling at destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 79,
+          "description": "Bill of lading fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 16,
+          "description": "Security surcharge (ISPS)"
+        },
+        {
+          "code": "UNKNOWN",
+          "description": "Equipment imbalance surcharge",
+          "amount": 113.39
+        }
+      ],
+      "statedTotal": 3969.39
+    }
+  },
+  {
+    "file": "inv-048-nwo.txt",
+    "shipmentId": "FLX-10233",
+    "planted": [],
+    "expectedFindings": [],
+    "expected": {
+      "invoiceNumber": "NWO-26-42631",
+      "carrier": "Northwind Ocean Line",
+      "containerNumber": "NWOU2258385",
+      "currency": "EUR",
+      "lines": [
+        {
+          "code": "OCEAN_FREIGHT",
+          "amount": 1755,
+          "description": "Grundfracht / Base freight"
+        },
+        {
+          "code": "BAF",
+          "amount": 350,
+          "description": "Treibstoffzuschlag / Fuel surcharge"
+        },
+        {
+          "code": "THC_ORIGIN",
+          "amount": 222,
+          "description": "THC Ladehafen / origin"
+        },
+        {
+          "code": "THC_DEST",
+          "amount": 252,
+          "description": "THC Löschhafen / destination"
+        },
+        {
+          "code": "DOC_FEE",
+          "amount": 45,
+          "description": "B/L-Gebühr / B/L fee"
+        },
+        {
+          "code": "ISPS",
+          "amount": 18,
+          "description": "ISPS-Zuschlag / ISPS"
+        }
+      ],
+      "statedTotal": 2642
+    }
+  }
+]

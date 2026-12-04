@@ -1,0 +1,16 @@
+Bluewater Shipping Ltd. | Tax invoice
+Ref: BWS-26-43697    Date: 22 Nov 2026
+Customer: Flexport International B.V.
+Equipment: BWSU2179191 (40HC)
+
+Charges
+ 1. Sea freight 40HC ........................ $2,958.00
+ 2. Fuel surcharge (BAF) .................... $341.00
+ 3. Terminal handling, Shanghai (origin) .... $170.00
+ 4. Terminal handling at destination ........ $292.00
+ 5. Bill of lading fee ...................... $79.00
+ 6. Security surcharge (ISPS) ............... $16.00
+ 7. Equipment imbalance surcharge ........... $113.39
+
+Amount payable: $3,969.39
+Please quote our reference with your payment.

@@ -1,0 +1,15 @@
+Bluewater Shipping Ltd. | Tax invoice
+Ref: BWS-26-52639    Date: 12 Nov 2026
+Customer: Flexport International B.V.
+Equipment: BWSU2891903 (40HC)
+
+Charges
+ 1. Ocean freight - FCL ..................... €3,019.00
+ 2. Bunker surcharge ........................ €206.00
+ 3. Origin THC .............................. €226.00
+ 4. Terminal handling at destination ........ €300.00
+ 5. Bill of lading fee ...................... €58.00
+ 6. ISPS .................................... €21.00
+
+Amount payable: €3,830.00
+Please quote our reference with your payment.

@@ -1,0 +1,16 @@
+Bluewater Shipping Ltd. | Tax invoice
+Ref: BWS-26-57779    Date: 3 Nov 2026
+Customer: Flexport International B.V.
+Equipment: BWSU2179191 (40HC)
+
+Charges
+ 1. Sea freight 40HC ........................ $2,958.00
+ 2. Bunker surcharge ........................ $341.00
+ 3. Terminal handling, Shanghai (origin) .... $170.00
+ 4. Destination THC Rotterdam ............... $292.00
+ 5. Bill of lading fee ...................... $79.00
+ 6. Security surcharge (ISPS) ............... $16.00
+ 7. Equipment imbalance surcharge ........... $62.99
+
+Amount payable: $4,018.99
+Please quote our reference with your payment.

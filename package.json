@@ -1,0 +1,28 @@
+{
+  "name": "freightops-agent",
+  "private": true,
+  "description": "Freight invoice validation agent: LLM extraction, deterministic checks, per-customer rules, Temporal workflows and an operator console.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "db:migrate": "tsx db/migrate.ts",
+    "db:seed": "tsx db/seed.ts",
+    "worker": "npm run start -w @freightops/worker",
+    "ingest": "npm run ingest -w @freightops/worker --",
+    "console": "npm run dev -w @freightops/console",
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/core && tsc -p apps/worker && tsc -p evals && tsc -p db && tsc -p apps/console --noEmit",
+    "eval:generate": "tsx evals/generate.ts",
+    "eval:rules": "tsx evals/run-rules.ts",
+    "eval:e2e": "tsx evals/run-e2e.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

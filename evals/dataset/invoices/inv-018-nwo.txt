@@ -1,0 +1,15 @@
+NORTHWIND OCEAN LINE A/S
+RECHNUNG / INVOICE  Nr. NWO-26-49742
+Datum / Date: 19.11.2026
+Empfänger / Bill to: Flexport International B.V.
+Container-Nr.: NWOU 225838-5
+
+Pos | Leistung / Service | Betrag EUR
+1 | Seefracht / Sea freight | 1.755,00
+2 | Bunkerzuschlag / BAF | 350,00
+3 | Terminalgebühr Abgangshafen / THC origin | 262,56
+4 | Terminalgebühr Zielhafen / THC destination | 252,00
+5 | B/L-Gebühr / B/L fee | 45,00
+6 | ISPS-Zuschlag / ISPS | 18,00
+
+Gesamtbetrag / Total: EUR 2.682,56
