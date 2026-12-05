@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { ExtractionError, OllamaLlm, extractInvoice, type ExtractedInvoice, type FindingType } from "@freightops/core";
+import { ExtractionError, createLlmFromEnv, extractInvoice, type ExtractedInvoice, type FindingType } from "@freightops/core";
 import { FindingScore, assess, loadDataset } from "./score";
 
 /**
@@ -11,9 +11,15 @@ import { FindingScore, assess, loadDataset } from "./score";
  * A model can misread a number and still end up "correct" by accident, or read
  * everything right and still miss a planted problem, so both are reported.
  *
- *   npm run eval:e2e                      (OLLAMA_MODEL, default qwen2.5:7b)
+ *   npm run eval:e2e                      (model from LLM_PROVIDER / LLM_MODEL, see .env.example)
  *   npm run eval:e2e -- --limit 10
  */
+
+try {
+  process.loadEnvFile(join(__dirname, "..", ".env"));
+} catch {
+  /* no .env: use the shell environment */
+}
 
 const args = process.argv.slice(2);
 const limitIdx = args.indexOf("--limit");
@@ -32,22 +38,31 @@ interface FieldTally {
 
 const near = (a: number, b: number) => Math.abs(a - b) < 0.011;
 
-function compare(exp: ExtractedInvoice, got: ExtractedInvoice, t: FieldTally) {
-  if (got.invoiceNumber.trim() === exp.invoiceNumber) t.invoiceNumber++;
-  if (got.containerNumber === exp.containerNumber) t.containerNumber++;
-  if (got.currency === exp.currency) t.currency++;
-  if (near(got.statedTotal, exp.statedTotal)) t.statedTotal++;
-  if (got.lines.length === exp.lines.length) t.lineCount++;
+/** Scores one extraction and returns a readable list of what was misread. */
+function compare(exp: ExtractedInvoice, got: ExtractedInvoice, t: FieldTally): string[] {
+  const misreads: string[] = [];
+  const field = (name: keyof FieldTally, ok: boolean, e: unknown, g: unknown) => {
+    if (ok) t[name]++;
+    else misreads.push(`${name}: expected ${JSON.stringify(e)}, got ${JSON.stringify(g)}`);
+  };
+  field("invoiceNumber", got.invoiceNumber.trim() === exp.invoiceNumber, exp.invoiceNumber, got.invoiceNumber);
+  field("containerNumber", got.containerNumber === exp.containerNumber, exp.containerNumber, got.containerNumber);
+  field("currency", got.currency === exp.currency, exp.currency, got.currency);
+  field("statedTotal", near(got.statedTotal, exp.statedTotal), exp.statedTotal, got.statedTotal);
+  field("lineCount", got.lines.length === exp.lines.length, exp.lines.length, got.lines.length);
   exp.lines.forEach((line, i) => {
     t.linesExpected++;
     const g = got.lines[i];
     if (g && near(g.amount, line.amount)) t.lineAmounts++;
+    else misreads.push(`line ${i + 1} amount: expected ${line.amount}, got ${g?.amount}`);
     if (g && g.code === line.code) t.lineCodes++;
+    else misreads.push(`line ${i + 1} code ("${line.description}"): expected ${line.code}, got ${g?.code}`);
   });
+  return misreads;
 }
 
 async function main() {
-  const llm = new OllamaLlm();
+  const llm = createLlmFromEnv();
   const data = loadDataset().slice(0, limit);
   const score = new FindingScore();
   const tally: FieldTally = {
@@ -59,6 +74,7 @@ async function main() {
   let repaired = 0;
   const seen: Array<{ carrier: string; invoiceNumber: string }> = [];
   const perInvoice: unknown[] = [];
+  const allMisreads: string[] = [];
 
   for (const item of data) {
     const started = Date.now();
@@ -66,12 +82,13 @@ async function main() {
       const result = await extractInvoice(item.text, llm);
       latencies.push(Date.now() - started);
       if (result.repaired) repaired++;
-      compare(item.expected, result.invoice, tally);
+      const misreads = compare(item.expected, result.invoice, tally);
+      allMisreads.push(...misreads.map((m) => `${item.file}: ${m}`));
       const { findings, route } = assess(result.invoice, seen);
       const actual = [...new Set(findings.map((f) => f.type))] as FindingType[];
       score.add(item.file, item.expectedFindings, actual, route);
       seen.push({ carrier: result.invoice.carrier, invoiceNumber: result.invoice.invoiceNumber });
-      perInvoice.push({ file: item.file, expected: item.expectedFindings, actual, route, ms: Date.now() - started });
+      perInvoice.push({ file: item.file, expected: item.expectedFindings, actual, route, misreads, ms: Date.now() - started });
       process.stdout.write(".");
     } catch (e) {
       if (!(e instanceof ExtractionError)) throw e;
@@ -106,6 +123,9 @@ Extraction failures (sent to a person): ${failures.length}${failures.length ? ` 
 Needed a repair round: ${repaired}
 Median latency: ${(p50 / 1000).toFixed(1)}s per invoice
 
+## Misreads
+${allMisreads.length ? allMisreads.slice(0, 40).map((m) => `- ${m}`).join("\n") : "None."}${allMisreads.length > 40 ? `\n- ...and ${allMisreads.length - 40} more (see the .json file)` : ""}
+
 ## Findings after extraction
 ${score.markdown()}
 `;
@@ -119,5 +139,6 @@ ${score.markdown()}
 
 main().catch((e) => {
   console.error(e);
-  process.exit(1);
+  // exitCode instead of exit(): lets open HTTP sockets close cleanly (avoids a libuv assertion on Windows)
+  process.exitCode = 1;
 });

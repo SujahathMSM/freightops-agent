@@ -9,3 +9,6 @@ export type { StructuredLlm, ChatMessage } from "./llm/types";
 export { OllamaLlm } from "./llm/ollama";
 export { ScriptedLlm } from "./llm/scripted";
 export { ReplayLlm } from "./llm/replay";
+export { AnthropicLlm } from "./llm/anthropic";
+export { OpenAICompatibleLlm } from "./llm/openai-compatible";
+export { createLlmFromEnv } from "./llm/factory";

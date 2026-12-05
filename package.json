@@ -24,5 +24,12 @@
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "esbuild@0.21.5": true,
+    "@swc/core@1.16.22": true,
+    "protobufjs@7.6.6": true,
+    "protobufjs@8.8.1": true
   }
 }

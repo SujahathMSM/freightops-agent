@@ -5,20 +5,19 @@ services:
       POSTGRES_USER: freightops
       POSTGRES_PASSWORD: freightops
       POSTGRES_DB: freightops
-    ports: ["5432:5432"]
+    ports: ["55432:5432"]
     volumes: [pgdata:/var/lib/postgresql/data]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U freightops"]
       interval: 2s
       retries: 20
 
-  # Temporal dev server (single binary, in-memory by default). Web UI on http://localhost:8233
+  # Temporal dev server (single binary). Web UI on http://localhost:8233
+  # Runs in memory: workflow history is lost when the container is recreated, which is fine for local dev.
   temporal:
     image: temporalio/temporal:latest
-    command: ["server", "start-dev", "--ip", "0.0.0.0", "--db-filename", "/data/temporal.db"]
+    command: ["server", "start-dev", "--ip", "0.0.0.0"]
     ports: ["7233:7233", "8233:8233"]
-    volumes: [temporaldata:/data]
 
 volumes:
   pgdata:
-  temporaldata:

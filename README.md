@@ -49,6 +49,26 @@ flowchart LR
 
 **Memory**: when an operator corrects a charge type during review ("Container cleaning fee" from Kestrel → `DETENTION`), it is stored as an alias for that carrier. The next invoice with that wording gets the right type from memory, without asking the model, and the console shows that it came from memory.
 
+## Screenshots
+
+**Invoice queue.** What needs a person, and why.
+![Invoice queue](docs/screenshots/01-invoice-queue.png)
+
+**Review page.** Original document next to the extraction; the unmapped charge is highlighted, and changing its type teaches the agent.
+![Invoice review](docs/screenshots/02-invoice-review.png)
+
+**Customer rules and learned memory.** An operator mapped Kestrel's "Container cleaning fee" to `OCEAN_FREIGHT`, a deliberately wrong correction to test the guardrails.
+![Customers and memory](docs/screenshots/03-customers-and-memory.png)
+
+**Memory applied, and caught.** When the same invoice arrives again, the line gets its charge type from memory instead of the model ("charge type from operator memory"). The checks still run on the result: the invoice is flagged as a `DUPLICATE_INVOICE`, and the bad mapping shows up as a `DUPLICATE_CHARGE` because ocean freight is now billed twice. A wrong lesson would only pass the checks if the amount happened to match the agreed rate for a charge type not already on the invoice, which is why every use of memory is also marked in the UI.
+![Memory applied](docs/screenshots/06-memory-applied.png)
+
+**Temporal: one workflow per invoice.** Running ones are waiting for a review or for the customer's invoicing day.
+![Temporal workflows](docs/screenshots/04-temporal-workflows.png)
+
+**Temporal event history of one invoice.** Read it bottom-up: `assess` routes it to review, a 1-day escalation timer starts, the operator's `review` signal arrives and cancels it, the customer lines are prepared, and a 6-day timer holds the invoice until Friday. The full export is in [`docs/temporal-event-history.json`](docs/temporal-event-history.json).
+![Temporal event history](docs/screenshots/05-temporal-event-history.png)
+
 ## Design decisions
 
 **The LLM reads; code decides.** The model does the one thing code can't: turn a messy document into structured data. Everything involving money (sums, rate comparisons, duplicate detection, the approve/review decision) is plain TypeScript that can be unit-tested and gives the same answer every time. The model never decides whether something gets paid.
@@ -85,6 +105,38 @@ The headline number in both is **unsafe auto-approvals**: invoices with a plante
 Current rules eval: 37/37 planted problems found, 0 false findings, 0 unsafe auto-approvals.
 
 The e2e eval reports field-level accuracy (invoice number, container, total, line amounts, charge codes), repair-round count, failures and median latency per model, and writes `evals/results/e2e-<model>.md`. Run it with a couple of models and commit the results to compare them.
+
+### Comparing models
+
+The same eval runs against any provider; set `LLM_PROVIDER` (and the key) in `.env`:
+
+| `LLM_PROVIDER` | Default model | Key | Structured output |
+|---|---|---|---|
+| `ollama` | `qwen2.5:7b` | none (local) | JSON schema as `format` |
+| `anthropic` | `claude-sonnet-5-5` | `ANTHROPIC_API_KEY` | forced tool call with the schema as `input_schema` |
+| `mistral` | `mistral-large-4` | `MISTRAL_API_KEY` | `response_format: json_schema` |
+| `meta` (Meta Model API) | `muse-wonder-1.0` | `MODEL_API_KEY` | `response_format: json_schema` |
+| `llama` (older Meta Llama API) | `Llama-4-Maverick-17B-128E-Instruct-FP8` | `LLAMA_API_KEY` | `json_schema`, falls back to `json_object` |
+| `groq` | `llama-3.3-70b-versatile` | `GROQ_API_KEY` | `json_object` + schema in prompt |
+
+Override the model with `LLM_MODEL`. Hosted adapters retry 429/5xx with backoff, and `LLM_MIN_INTERVAL_MS` paces requests for free-tier rate limits. The report lists every misread value, so you can see where a model goes wrong, not just how often.
+
+### Results (48 invoices, December 2026)
+
+| Model | Where it runs | Line amounts | Charge codes | Invoice no. | Findings P / R | Unsafe auto-approvals | Median latency |
+|---|---|---:|---:|---:|---:|---:|---:|
+| `qwen3:4b-instruct` | local, RTX 2050 (4 GB) | 100% | 100% | 95.8% (2 misses) | 100% / 100% | 0 | 13.6 s |
+| `claude-sonnet-5-5` | Anthropic API | 100% | 100% | 100% | 100% / 100% | 0 | 2.9 s |
+| `muse-wonder-1.0` | Meta Model API | 100% | 100% | 100% | 100% / 100% | 0 | 10.3 s |
+| `mistral-large-4` | Mistral API | 100% | 100% | 100% | 100% / 100% | 0 | 14.3 s |
+
+No extraction failures or repair rounds for any model.
+
+What this says, and what it doesn't:
+
+- **The dataset is too clean to separate the hosted models.** All three got everything right. These are well-formed text invoices; real ones arrive as scanned PDFs with OCR noise, rotated tables and handwritten notes. A harder v2 dataset is the next step before using this to pick a model.
+- **A 4B model on a laptop GPU is already good enough on this data.** Its two misreads were invoice numbers. Because the cross-checks don't depend on the invoice number (except duplicate detection), they didn't change any approve/review decision, but a wrong invoice number could hide a duplicate, which is why the field is scored.
+- **With accuracy tied, the choice comes down to latency, cost and where data may go.** Sonnet was about 5x faster than the rest; the local model is free and keeps invoices on-premises.
 
 ## Running it
 

@@ -9,7 +9,7 @@ export class OllamaLlm implements StructuredLlm {
   readonly name: string;
 
   constructor(
-    private readonly model = process.env.OLLAMA_MODEL ?? "qwen2.5:7b",
+    private readonly model = process.env.LLM_MODEL ?? process.env.OLLAMA_MODEL ?? "qwen2.5:7b",
     private readonly baseUrl = process.env.OLLAMA_URL ?? "http://localhost:11434",
     private readonly timeoutMs = Number(process.env.OLLAMA_TIMEOUT_MS ?? 180_000),
   ) {

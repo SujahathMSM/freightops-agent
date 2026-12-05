@@ -19,7 +19,7 @@ types.setTypeParser(1700, (v) => Number.parseFloat(v));
 let pool: Pool | undefined;
 export function db(): Pool {
   pool ??= new Pool({
-    connectionString: process.env.DATABASE_URL ?? "postgres://freightops:freightops@localhost:5432/freightops",
+    connectionString: process.env.DATABASE_URL ?? "postgres://freightops:freightops@127.0.0.1:55432/freightops",
     max: 10,
   });
   return pool;
